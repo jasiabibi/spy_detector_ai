@@ -1,0 +1,16 @@
+{
+  "accuracy": 100.0,
+  "features": [
+    "device_type",
+    "port_count",
+    "has_camera_port",
+    "has_telnet",
+    "has_smb",
+    "is_known_manufacturer",
+    "traffic_mb",
+    "signal_strength"
+  ],
+  "n_estimators": 150,
+  "training_samples": 262,
+  "test_samples": 88
+}
